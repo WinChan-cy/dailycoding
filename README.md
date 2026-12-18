@@ -10,8 +10,9 @@
 
 - Personal Projects
 
-#Projects
-（1） Student Management System
+# Projects
+（1）Student Management System
+
 A simple student management system built with Python while learning object-oriented programming.
 
 使用 Python 编写的学生管理系统，用于练习面向对象编程。
