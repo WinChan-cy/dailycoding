@@ -23,8 +23,7 @@ class Student:
         else:
             raise ValueError("成绩不符合规则")
     def get_average(self):
-        if len(self.grades)>0:
-            average=sum(self.grades.values())/len(self.grades)
-        else:
-            return 0
+        if len(self.grades) ==0:
+            return None
+        average=sum(self.grades.values())/len(self.grades)
         return average

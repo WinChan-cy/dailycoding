@@ -35,8 +35,12 @@ class GradeManager:
 
     def show_all_students(self):
         for student_id, student in self.students.items():
-            average = student.get_average()
-            print(student.name, student.student_id, average)
+                average = student.get_average()
+                if average is None:
+                    print(student.name,"暂无成绩")
+                else:
+                    print(student.name, student.student_id, average)
+            
 
     def get_top_student(self):
         if len(self.students) == 0:
@@ -47,7 +51,9 @@ class GradeManager:
 
         for student_id, student in self.students.items():
             average = student.get_average()
-            if average > top_average:
+            if average is None:
+                continue
+            elif average >= top_average:
                 top_average = average
                 top_student = student
 
