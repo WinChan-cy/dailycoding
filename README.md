@@ -4,15 +4,29 @@
 プログラミングの練習や学習メモ、個人プロジェクトをまとめています。
 
 # Contents
-- Python Practice
-
+- Python
+- C
+- NumPy
+- Pandas
 - Learning Notes
-
 - Personal Projects
 
 # Projects
-（1）Student Management System
+Projects
 
-A simple student management system built with Python while learning object-oriented programming.
+01. Python Student Management System
+A student management system built with Python to practice object-oriented programming and data management.
 
-使用 Python 编写的学生管理系统，用于练习面向对象编程。
+使用Python开发的学生管理系统，用于实践面向对象编程和数据管理。
+
+02. C Student Management System — In Progress
+
+A student management system focusing on structures, pointers and dynamic memory management.
+
+使用C语言开发的学生管理系统，主要实践结构体、指针与动态内存管理。
+
+03. CTrace — In Development
+
+A C program visualization and learning support tool for beginners.
+
+面向C语言初学者的程序执行可视化与学习辅助工具。
